@@ -1,0 +1,7 @@
+numpy
+pandas
+pillow
+scikit-learn
+imagehash
+opencv-python
+matplotlib

@@ -1,0 +1,47 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables / secrets
+.env
+
+# Model checkpoints
+checkpoints/
+checkpoints_no_duplic./
+
+# Datasets
+dataset/
+real_world_test/
+
+# Evaluation outputs
+evaluation/
+evaluation_clean/
+evaluation_clean_h3/
+
+# Exported/generated files
+export/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
